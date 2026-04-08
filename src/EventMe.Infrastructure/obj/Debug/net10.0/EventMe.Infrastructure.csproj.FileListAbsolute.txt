@@ -1,0 +1,17 @@
+C:\dev\Projects\Event.me\src\EventMe.Infrastructure\bin\Debug\net10.0\EventMe.Infrastructure.deps.json
+C:\dev\Projects\Event.me\src\EventMe.Infrastructure\bin\Debug\net10.0\EventMe.Infrastructure.dll
+C:\dev\Projects\Event.me\src\EventMe.Infrastructure\bin\Debug\net10.0\EventMe.Infrastructure.pdb
+C:\dev\Projects\Event.me\src\EventMe.Infrastructure\bin\Debug\net10.0\EventMe.Application.dll
+C:\dev\Projects\Event.me\src\EventMe.Infrastructure\bin\Debug\net10.0\EventMe.Domain.dll
+C:\dev\Projects\Event.me\src\EventMe.Infrastructure\bin\Debug\net10.0\EventMe.Domain.pdb
+C:\dev\Projects\Event.me\src\EventMe.Infrastructure\bin\Debug\net10.0\EventMe.Application.pdb
+C:\dev\Projects\Event.me\src\EventMe.Infrastructure\obj\Debug\net10.0\EventMe.Infrastructure.csproj.AssemblyReference.cache
+C:\dev\Projects\Event.me\src\EventMe.Infrastructure\obj\Debug\net10.0\EventMe.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\dev\Projects\Event.me\src\EventMe.Infrastructure\obj\Debug\net10.0\EventMe.Infrastructure.AssemblyInfoInputs.cache
+C:\dev\Projects\Event.me\src\EventMe.Infrastructure\obj\Debug\net10.0\EventMe.Infrastructure.AssemblyInfo.cs
+C:\dev\Projects\Event.me\src\EventMe.Infrastructure\obj\Debug\net10.0\EventMe.Infrastructure.csproj.CoreCompileInputs.cache
+C:\dev\Projects\Event.me\src\EventMe.Infrastructure\obj\Debug\net10.0\EventMe..CABD2221.Up2Date
+C:\dev\Projects\Event.me\src\EventMe.Infrastructure\obj\Debug\net10.0\EventMe.Infrastructure.dll
+C:\dev\Projects\Event.me\src\EventMe.Infrastructure\obj\Debug\net10.0\refint\EventMe.Infrastructure.dll
+C:\dev\Projects\Event.me\src\EventMe.Infrastructure\obj\Debug\net10.0\EventMe.Infrastructure.pdb
+C:\dev\Projects\Event.me\src\EventMe.Infrastructure\obj\Debug\net10.0\ref\EventMe.Infrastructure.dll

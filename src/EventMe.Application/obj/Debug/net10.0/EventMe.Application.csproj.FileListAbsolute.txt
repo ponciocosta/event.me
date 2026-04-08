@@ -1,0 +1,15 @@
+C:\dev\Projects\Event.me\src\EventMe.Application\obj\Debug\net10.0\EventMe.Application.csproj.AssemblyReference.cache
+C:\dev\Projects\Event.me\src\EventMe.Application\obj\Debug\net10.0\EventMe.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\dev\Projects\Event.me\src\EventMe.Application\obj\Debug\net10.0\EventMe.Application.AssemblyInfoInputs.cache
+C:\dev\Projects\Event.me\src\EventMe.Application\obj\Debug\net10.0\EventMe.Application.AssemblyInfo.cs
+C:\dev\Projects\Event.me\src\EventMe.Application\obj\Debug\net10.0\EventMe.Application.csproj.CoreCompileInputs.cache
+C:\dev\Projects\Event.me\src\EventMe.Application\bin\Debug\net10.0\EventMe.Application.deps.json
+C:\dev\Projects\Event.me\src\EventMe.Application\bin\Debug\net10.0\EventMe.Application.dll
+C:\dev\Projects\Event.me\src\EventMe.Application\bin\Debug\net10.0\EventMe.Application.pdb
+C:\dev\Projects\Event.me\src\EventMe.Application\bin\Debug\net10.0\EventMe.Domain.dll
+C:\dev\Projects\Event.me\src\EventMe.Application\bin\Debug\net10.0\EventMe.Domain.pdb
+C:\dev\Projects\Event.me\src\EventMe.Application\obj\Debug\net10.0\EventMe..D56A126D.Up2Date
+C:\dev\Projects\Event.me\src\EventMe.Application\obj\Debug\net10.0\EventMe.Application.dll
+C:\dev\Projects\Event.me\src\EventMe.Application\obj\Debug\net10.0\refint\EventMe.Application.dll
+C:\dev\Projects\Event.me\src\EventMe.Application\obj\Debug\net10.0\EventMe.Application.pdb
+C:\dev\Projects\Event.me\src\EventMe.Application\obj\Debug\net10.0\ref\EventMe.Application.dll

@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "pdP5lrkS1V8=",
+  "success": true,
+  "projectFilePath": "C:\\dev\\Projects\\Event.me\\src\\EventMe.Domain\\EventMe.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\dev\\.nuget\\packages\\mediatr\\12.4.1\\mediatr.12.4.1.nupkg.sha512",
+    "C:\\Users\\dev\\.nuget\\packages\\mediatr.contracts\\2.0.1\\mediatr.contracts.2.0.1.nupkg.sha512",
+    "C:\\Users\\dev\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

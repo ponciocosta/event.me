@@ -1,0 +1,12 @@
+C:\dev\Projects\Event.me\src\EventMe.Domain\obj\Debug\net10.0\EventMe.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\dev\Projects\Event.me\src\EventMe.Domain\obj\Debug\net10.0\EventMe.Domain.AssemblyInfoInputs.cache
+C:\dev\Projects\Event.me\src\EventMe.Domain\obj\Debug\net10.0\EventMe.Domain.AssemblyInfo.cs
+C:\dev\Projects\Event.me\src\EventMe.Domain\obj\Debug\net10.0\EventMe.Domain.csproj.CoreCompileInputs.cache
+C:\dev\Projects\Event.me\src\EventMe.Domain\bin\Debug\net10.0\EventMe.Domain.deps.json
+C:\dev\Projects\Event.me\src\EventMe.Domain\bin\Debug\net10.0\EventMe.Domain.dll
+C:\dev\Projects\Event.me\src\EventMe.Domain\bin\Debug\net10.0\EventMe.Domain.pdb
+C:\dev\Projects\Event.me\src\EventMe.Domain\obj\Debug\net10.0\EventMe.Domain.csproj.AssemblyReference.cache
+C:\dev\Projects\Event.me\src\EventMe.Domain\obj\Debug\net10.0\EventMe.Domain.dll
+C:\dev\Projects\Event.me\src\EventMe.Domain\obj\Debug\net10.0\refint\EventMe.Domain.dll
+C:\dev\Projects\Event.me\src\EventMe.Domain\obj\Debug\net10.0\EventMe.Domain.pdb
+C:\dev\Projects\Event.me\src\EventMe.Domain\obj\Debug\net10.0\ref\EventMe.Domain.dll
